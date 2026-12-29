@@ -1,0 +1,17 @@
+{
+ "name": "fus4_transfusion",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.9096,
+ "chance": 0.0002,
+ "first10_loss": 2.72139,
+ "last10_loss": 1.01905,
+ "gpu_h": 0.132,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 19:35",
+ "notes": "TransFusion (Bai et al. 2022): queries from the LiDAR heatmap, first decoder layer on the bird's-eye view, second on the image with a Gaussian mask around the projected query; class AP [0.95, 0.906, 0.873]; with the image of another frame 0.4381; 10000 steps, batch 8; LiDAR only, same steps 0.8370 [0.937, 0.803, 0.771] (information, not part of the verdict); peak VRAM 2.3 GiB; seed 777"
+}
